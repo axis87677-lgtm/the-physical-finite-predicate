@@ -2,13 +2,13 @@
 
 ## Predicate
 
-\( P_f(x) \) holds if and only if \( x \) is a finite physical result produced by finite means.
+**P(x)** holds if and only if x is a finite physical result produced by finite means.
 
 An infinite whole does not produce a finite result on its own. A finite configuration is reached only by finite procedures, or by the discrete items of a series each acting separately. What is called continuous or an infinite series is a collection of discrete local parts. Each part is a finite physical configuration that interacts only with what is local to its region. There is no single infinite interaction that acts as a whole across everything.
 
 An infinite description plus a finite procedure can yield a finite result, but the procedure itself remains a finite number of steps. The parts compute it locally.
 
-\( P_f(x) \) fails only if some state or transition requires an infinite whole, acting by itself, to produce the finite result. No observed chain does.
+**P(x)** fails only if some state or transition requires an infinite whole, acting by itself, to produce the finite result. No observed chain does.
 
 ## Evidence in physical reality
 
