@@ -21,4 +21,4 @@ In quantum field theory the vacuum is a sum of independent harmonic-oscillator m
 ### Locality of interactions
 In the Standard Model every interaction term in the Lagrangian is local: the field at a point couples only to other fields at the same point. Propagation is by finite-speed signals (light-speed or slower). No physical process requires an infinite whole to produce a finite local result. Every measured outcome is the result of a finite number of local transitions.
 
-These are the observed chains. Each mode or interaction is a separate finite part that acts only locally. The finite result is produced by those parts, not by an infinite whole acting as one.
+These are the observed chains. Each mode or interaction is a separate finite part that acts only locally. The finite result is produced by those parts, not by an infinite whole acting as one. Every physical result is finite, even under the so-called continuous description.
