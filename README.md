@@ -1,9 +1,10 @@
 # The Physical Finite Predicate
 
-> **Scope & "Local" Clarification**
+
+ > **Scope & "Local" Clarification**
 
 
-> * **Reality & Decoherence Boundary:** Uncollapsed or non-local processes can occur in the background/field, but any effect that enters human reality, interaction, or conscious experience must decohere into a definite outcome (with measurement acting as the halting state).
+> * **Reality & Decoherence Boundary:** Uncollapsed or non-local processes can occur in the background/field, but any effect that enters the reality, interaction, or registered state of a conscious agent, detector, or artificial machine system must decohere into a definite outcome (with measurement acting as the halting state).
 
 > * **"Local" Meaning:** Here, "local" means spatial adjacency or nearby regions (like a neighboring property touching yours), not quantum locality/non-locality or collapse. Interactions happen at local regions bounded in space and information by Bekenstein and holographic bounds, without requiring an infinite whole acting as one indivisible cause.
 
